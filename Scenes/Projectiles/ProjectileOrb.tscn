@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://darwt6igt3qgn"]
+
+[ext_resource type="Texture2D" uid="uid://cbhbeh3wgjcgb" path="res://Assets/Sprites/OrbProjectile.png" id="1_f264y"]
+[ext_resource type="Script" uid="uid://jcopxh75m2ob" path="res://Scripts/OrbProjectile.cs" id="1_uiu5h"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_kogoh"]
+
+[node name="ProjectileOrb" type="Area2D" unique_id=614121558]
+scale = Vector2(1.5, 1.5)
+collision_layer = 2
+script = ExtResource("1_uiu5h")
+speed = 50
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1883371924]
+texture = ExtResource("1_f264y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2112393473]
+scale = Vector2(0.355, 0.355)
+shape = SubResource("CircleShape2D_kogoh")
+
+[node name="OnScreenNotifier" type="VisibleOnScreenNotifier2D" parent="." unique_id=1378203428]
+unique_name_in_owner = true

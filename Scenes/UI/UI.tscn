@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cc8ubwho7x11u"]
+
+[ext_resource type="Script" uid="uid://ppr1tclbqyvx" path="res://Scripts/Ui.cs" id="1_s86y4"]
+[ext_resource type="FontFile" uid="uid://c6hnnjvyq3oop" path="res://Assets/Fonts/Quantico/Quantico-Regular.ttf" id="2_636u5"]
+
+[sub_resource type="Theme" id="Theme_uiu5h"]
+default_font = ExtResource("2_636u5")
+default_font_size = 36
+
+[node name="UI" type="Control" unique_id=1590546499]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_s86y4")
+
+[node name="LifeCounter" type="RichTextLabel" parent="." unique_id=1073289046]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 28.0
+offset_top = 23.0
+offset_right = 321.0
+offset_bottom = 152.0
+theme = SubResource("Theme_uiu5h")
+text = "Lives: "
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=664614836]
+anchor_mode = 0

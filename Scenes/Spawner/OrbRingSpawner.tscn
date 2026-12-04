@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://d37jyw38d5shu"]
+
+[ext_resource type="Script" uid="uid://cb8b51rkmxp1l" path="res://Scripts/OrbRingSpawner.cs" id="1_fr78a"]
+
+[node name="OrbRingSpawner" type="Node2D" unique_id=1657576010]
+script = ExtResource("1_fr78a")
