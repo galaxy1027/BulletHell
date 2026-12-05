@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://c5dnxuyolwb1c"]
+
+[ext_resource type="Texture2D" uid="uid://damdvwhdik7fj" path="res://Assets/Sprites/PlayerBullet.png" id="1_tgefq"]
+[ext_resource type="Script" uid="uid://buhbjy0lpo11r" path="res://Scenes/Projectiles/PlayerBullet.cs" id="1_uwpag"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_kogoh"]
+radius = 2.0
+height = 34.0
+
+[node name="PlayerBullet" type="Area2D" unique_id=699284759]
+collision_layer = 6
+collision_mask = 2
+script = ExtResource("1_uwpag")
+speed = 300.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=8348937]
+shape = SubResource("CapsuleShape2D_kogoh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1037947189]
+texture = ExtResource("1_tgefq")
+
+[node name="PlayerBulletOnScreenNotifier" type="VisibleOnScreenNotifier2D" parent="." unique_id=1304348330]
+unique_name_in_owner = true
+rect = Rect2(-2, 12, 4, 4)

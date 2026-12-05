@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dm67hm12i3qhb"]
+
+[ext_resource type="Script" uid="uid://217pknty87vp" path="res://Scripts/EnemyMovement/PathFollow2d.cs" id="1_c450y"]
+
+[node name="EnemyPathFollow" type="PathFollow2D" unique_id=2096034593]
+rotation = 2.0947912
+scale = Vector2(1, 0.99999994)
+rotates = false
+loop = false
+script = ExtResource("1_c450y")

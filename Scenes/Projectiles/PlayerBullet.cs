@@ -1,23 +1,16 @@
 using Godot;
 using System;
 
-public partial class OrbProjectile : Area2D
+public partial class PlayerBullet : Area2D
 {
-    [Export] private Vector2 direction;
-    [Export] private int speed;
+    [Export] private float speed;
+    private Vector2 direction = Vector2.Up;
     private VisibleOnScreenNotifier2D notifier;
-
-
-    public void Initialize(Vector2 direction, int speed)
-    {
-        this.direction = direction;
-        this.speed = speed;
-    }
     // Called when the node enters the scene tree for the first time.
     public override void _Ready()
     {
-        BodyEntered += OnProjectileAreaEntered;
-        notifier = GetNodeOrNull<VisibleOnScreenNotifier2D>("%OnScreenNotifier");
+        AreaEntered += OnProjectileAreaEntered;
+        notifier = GetNodeOrNull<VisibleOnScreenNotifier2D>("%PlayerBulletOnScreenNotifier");
         if (notifier != null)
         {
             notifier.ScreenExited += OnScreenExited;
@@ -29,11 +22,6 @@ public partial class OrbProjectile : Area2D
         }
     }
 
-    // Called every frame. 'delta' is the elapsed time since the previous frame.
-    public override void _Process(double delta)
-    {
-    }
-
     public override void _PhysicsProcess(double delta)
     {
         this.Position += direction.Normalized() * speed * (float)delta;
@@ -41,16 +29,15 @@ public partial class OrbProjectile : Area2D
 
     private void OnProjectileAreaEntered(Node body)
     {
-        if (body is Player player)
+        if (body is EnemyGeneric enemy)
         {
-            player.Kill();
+            enemy.Kill();
+            QueueFree();
         }
-        QueueFree();
     }
-
     private void OnScreenExited()
     {
-        GD.Print("Freeing projectile");
+        GD.Print("Freeing player projectile");
         QueueFree();
     }
 }

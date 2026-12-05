@@ -11,11 +11,9 @@ public partial class OrbRingSpawner : Node2D
     // Called when the node enters the scene tree for the first time.
     public override void _Ready()
     {
-        SpawnSequence();
-
     }
 
-    public async void SpawnSequence()
+    public async void Fire()
     {
         float currentOffsetRad = 0;
         for (int i = 0; i < fireCount; i++)
@@ -36,8 +34,6 @@ public partial class OrbRingSpawner : Node2D
             await ToSignal(GetTree().CreateTimer(fireDelay), SceneTreeTimer.SignalName.Timeout);
             currentOffsetRad += fireOffsetDeg * (Mathf.Pi / 180);
         }
-        //GD.Print("Freeing Spawner");
-        //QueueFree();
     }
 
     // Called every frame. 'delta' is the elapsed time since the previous frame.

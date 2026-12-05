@@ -2,8 +2,14 @@
 
 [ext_resource type="PackedScene" uid="uid://lpmdm24bs4or" path="res://Scenes/Characters/Player.tscn" id="1_5jgm0"]
 [ext_resource type="PackedScene" uid="uid://cc8ubwho7x11u" path="res://Scenes/UI/UI.tscn" id="1_xvio3"]
-[ext_resource type="PackedScene" uid="uid://d37jyw38d5shu" path="res://Scenes/Spawner/OrbRingSpawner.tscn" id="3_riv1q"]
-[ext_resource type="PackedScene" uid="uid://darwt6igt3qgn" path="res://Scenes/Projectiles/ProjectileOrb.tscn" id="4_xvio3"]
+[ext_resource type="PackedScene" uid="uid://daemaltheuuro" path="res://Scenes/Characters/EnemyGeneric.tscn" id="3_riv1q"]
+[ext_resource type="PackedScene" uid="uid://dm67hm12i3qhb" path="res://Scenes/Levels/enemy_path_follow.tscn" id="3_xvio3"]
+
+[sub_resource type="Curve2D" id="Curve2D_kri6y"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 226, -340, 0, 0, 0, 0, 122.76542, -161.35593, 0, 0, 0, 0, 43.94444, -154.31262, 32.225925, 43.822983, -32.225925, -43.822983, -13.253085, -180.56497, -36.880245, 17.608288, 36.880245, -17.608288, -3.487654, -264.44446, -33.018517, -54.504707, 33.018517, 54.504707, 94.16666, -229.86816, 0, 0, 0, 0, 45.339504, -154.31262, 0, 0, 0, 0, -84.40123, -99.2467, 0, 0, 0, 0, -163.91974, 90.2825)
+}
+point_count = 9
 
 [node name="Node2D" type="Node2D" unique_id=79085410]
 
@@ -17,10 +23,17 @@ offset_bottom = -355.0
 [node name="Player" parent="." unique_id=105634025 instance=ExtResource("1_5jgm0")]
 unique_name_in_owner = true
 
-[node name="OrbRingSpawner" parent="." unique_id=1657576010 instance=ExtResource("3_riv1q")]
-position = Vector2(-143, -62)
-orbScene = ExtResource("4_xvio3")
-orbCount = 10
-fireCount = 3
-fireDelay = 0.5
-fireOffsetDeg = 10.0
+[node name="Path2D" type="Path2D" parent="." unique_id=404038153]
+position = Vector2(0, 190.99998)
+scale = Vector2(1.4336283, 1.5617646)
+curve = SubResource("Curve2D_kri6y")
+
+[node name="EnemyPathFollow" parent="Path2D" unique_id=2096034593 instance=ExtResource("3_xvio3")]
+position = Vector2(226, -340)
+speed = 0.1
+
+[node name="EnemyGeneric" parent="Path2D/EnemyPathFollow" unique_id=1549500254 instance=ExtResource("3_riv1q")]
+position = Vector2(3.0517578e-05, 1.5258789e-05)
+rotation = -2.0947912
+scale = Vector2(1.1160495, 1.0244824)
+OrbFireTimer = 3.0

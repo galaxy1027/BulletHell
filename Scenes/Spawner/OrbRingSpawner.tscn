@@ -1,6 +1,12 @@
 [gd_scene format=3 uid="uid://d37jyw38d5shu"]
 
-[ext_resource type="Script" uid="uid://cb8b51rkmxp1l" path="res://Scripts/OrbRingSpawner.cs" id="1_fr78a"]
+[ext_resource type="Script" uid="uid://cb8b51rkmxp1l" path="res://Scripts/Projectiles/OrbRingSpawner.cs" id="1_fr78a"]
+[ext_resource type="PackedScene" uid="uid://darwt6igt3qgn" path="res://Scenes/Projectiles/ProjectileOrb.tscn" id="2_yuo3m"]
 
 [node name="OrbRingSpawner" type="Node2D" unique_id=1657576010]
 script = ExtResource("1_fr78a")
+orbScene = ExtResource("2_yuo3m")
+orbCount = 5
+fireCount = 1
+fireDelay = 0.5
+fireOffsetDeg = 10.0

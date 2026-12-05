@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://lpmdm24bs4or"]
 
-[ext_resource type="Script" uid="uid://f2ufa0v1m3i" path="res://Scripts/Player.cs" id="1_gjot8"]
+[ext_resource type="Script" uid="uid://f2ufa0v1m3i" path="res://Scripts/Characters/Player.cs" id="1_gjot8"]
 [ext_resource type="Texture2D" uid="uid://ctex8fpyd2r08" path="res://Assets/Sprites/player.png" id="2_0el0d"]
+[ext_resource type="PackedScene" uid="uid://c5dnxuyolwb1c" path="res://Scenes/Projectiles/PlayerBullet.tscn" id="2_o5en2"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_fxtux"]
 
@@ -9,6 +10,8 @@
 collision_mask = 2
 script = ExtResource("1_gjot8")
 slowSpeed = 100.0
+fireDelay = 0.1
+bulletScene = ExtResource("2_o5en2")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1894946825]
 scale = Vector2(1.5, 1.5)
