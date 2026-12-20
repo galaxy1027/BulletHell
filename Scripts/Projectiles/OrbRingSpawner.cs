@@ -30,7 +30,6 @@ public partial class OrbRingSpawner : Node2D
                 orb.Initialize(orbDirection, orbSpeed);
                 GetTree().CurrentScene.AddChild(orb);
             }
-            GD.Print("Firing");
             await ToSignal(GetTree().CreateTimer(fireDelay), SceneTreeTimer.SignalName.Timeout);
             currentOffsetRad += fireOffsetDeg * (Mathf.Pi / 180);
         }

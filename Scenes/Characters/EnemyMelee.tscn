@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cjtda72ttdjgb"]
+
+[ext_resource type="Script" uid="uid://cyy18g6k6vju5" path="res://Scripts/Characters/EnemyMelee.cs" id="1_hae0d"]
+[ext_resource type="Texture2D" uid="uid://lp2fe3kytr7a" path="res://Assets/Sprites/EnemyGeneric.png" id="2_hae0d"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_73ypg"]
+
+[node name="EnemyMelee" type="Area2D" unique_id=67870552 groups=["Enemy"]]
+collision_layer = 2
+script = ExtResource("1_hae0d")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1176842363]
+scale = Vector2(1.8, 1.8)
+texture = ExtResource("2_hae0d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=787596902]
+scale = Vector2(1.8, 1.8)
+shape = SubResource("CircleShape2D_73ypg")

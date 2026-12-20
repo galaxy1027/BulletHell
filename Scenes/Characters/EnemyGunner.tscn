@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://daemaltheuuro"]
+
+[ext_resource type="Script" uid="uid://dfj60v051bx68" path="res://Scripts/Characters/EnemyGunner.cs" id="1_s5vyi"]
+[ext_resource type="Texture2D" uid="uid://lp2fe3kytr7a" path="res://Assets/Sprites/EnemyGeneric.png" id="2_cmpge"]
+[ext_resource type="PackedScene" uid="uid://d37jyw38d5shu" path="res://Scenes/Spawner/OrbRingSpawner.tscn" id="3_33coa"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_kogoh"]
+
+[node name="EnemyGunner" type="Area2D" unique_id=1549500254 groups=["Enemy"]]
+scale = Vector2(1.8, 1.8)
+collision_layer = 2
+script = ExtResource("1_s5vyi")
+OrbFireTimer = 1.5
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=266617708]
+texture = ExtResource("2_cmpge")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1400596617]
+scale = Vector2(0.795, 0.795)
+shape = SubResource("CircleShape2D_kogoh")
+
+[node name="EnemyOrbSpawnerGeneric" parent="." unique_id=1657576010 instance=ExtResource("3_33coa")]
+unique_name_in_owner = true
+orbCount = 10

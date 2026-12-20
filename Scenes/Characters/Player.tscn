@@ -10,7 +10,7 @@
 collision_mask = 2
 script = ExtResource("1_gjot8")
 slowSpeed = 100.0
-fireDelay = 0.1
+fireDelay = 0.08
 bulletScene = ExtResource("2_o5en2")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1894946825]

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cc8ubwho7x11u"]
 
-[ext_resource type="Script" uid="uid://ppr1tclbqyvx" path="res://Scripts/Ui.cs" id="1_s86y4"]
+[ext_resource type="Script" uid="uid://ppr1tclbqyvx" path="res://Scripts/UI/Ui.cs" id="1_s86y4"]
 [ext_resource type="FontFile" uid="uid://c6hnnjvyq3oop" path="res://Assets/Fonts/Quantico/Quantico-Regular.ttf" id="2_636u5"]
 
 [sub_resource type="Theme" id="Theme_uiu5h"]
@@ -28,3 +28,5 @@ text = "Lives: "
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=664614836]
 anchor_mode = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1045126508]

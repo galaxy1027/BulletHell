@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://dvwddebs26ikp"]
+
+[ext_resource type="Theme" uid="uid://bo7m6dwllgmsn" path="res://Assets/Themes/MenuTheme.tres" id="1_h8s0t"]
+[ext_resource type="Script" uid="uid://bdcv15j1l0h6h" path="res://Scripts/UI/OptionsScreen.cs" id="1_tut6h"]
+
+[node name="OptionsScreen" type="Control" unique_id=1901979471]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tut6h")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=318110494]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -168.25
+offset_top = -192.125
+offset_right = 168.25
+offset_bottom = 192.125
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 28
+
+[node name="FullscreenButton" type="Button" parent="VBoxContainer" unique_id=155449851]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("1_h8s0t")
+text = "Fullscreen: Off"
+
+[node name="VSyncButton" type="Button" parent="VBoxContainer" unique_id=1870375554]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("1_h8s0t")
+text = "V-Sync: On"
+
+[node name="BackButton" type="Button" parent="VBoxContainer" unique_id=1300510915]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("1_h8s0t")
+text = "Back"

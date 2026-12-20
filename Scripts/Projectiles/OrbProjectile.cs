@@ -45,7 +45,6 @@ public partial class OrbProjectile : Area2D
 
     private void OnScreenExited()
     {
-        GD.Print("Freeing projectile");
         QueueFree();
     }
 }

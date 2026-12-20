@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://b3ucjrr7bgif5"]
+
+[ext_resource type="Theme" uid="uid://bo7m6dwllgmsn" path="res://Assets/Themes/MenuTheme.tres" id="1_25ulu"]
+[ext_resource type="Script" uid="uid://cqasd7luuov27" path="res://Scripts/UI/TitleScreen.cs" id="1_plnf0"]
+[ext_resource type="Texture2D" uid="uid://cobu4wq2lo0d1" path="res://Assets/GOODS-04230817.jpg" id="2_m3d7j"]
+
+[node name="TitleScreen" type="Control" unique_id=1901979471]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_plnf0")
+
+[node name="ButtonsContainer" type="VBoxContainer" parent="." unique_id=318110494]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -168.25
+offset_top = -192.125
+offset_right = 168.25
+offset_bottom = 192.125
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 28
+
+[node name="StartButton" type="Button" parent="ButtonsContainer" unique_id=2050696925]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("1_25ulu")
+text = "Start"
+
+[node name="OptionsButton" type="Button" parent="ButtonsContainer" unique_id=1063457831]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("1_25ulu")
+text = "Options"
+
+[node name="ExitButton" type="Button" parent="ButtonsContainer" unique_id=987343902]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("1_25ulu")
+text = "Exit"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1077216264]
+position = Vector2(911.99994, 322)
+scale = Vector2(0.355, 0.37666667)
+texture = ExtResource("2_m3d7j")

@@ -37,7 +37,6 @@ public partial class PlayerBullet : Area2D
     }
     private void OnScreenExited()
     {
-        GD.Print("Freeing player projectile");
         QueueFree();
     }
 }

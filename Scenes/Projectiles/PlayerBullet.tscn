@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c5dnxuyolwb1c"]
 
 [ext_resource type="Texture2D" uid="uid://damdvwhdik7fj" path="res://Assets/Sprites/PlayerBullet.png" id="1_tgefq"]
-[ext_resource type="Script" uid="uid://buhbjy0lpo11r" path="res://Scenes/Projectiles/PlayerBullet.cs" id="1_uwpag"]
+[ext_resource type="Script" uid="uid://cvfoage56d63s" path="res://Scripts/Projectiles/PlayerBullet.cs" id="1_uwpag"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_kogoh"]
 radius = 2.0
@@ -11,7 +11,7 @@ height = 34.0
 collision_layer = 6
 collision_mask = 2
 script = ExtResource("1_uwpag")
-speed = 300.0
+speed = 1000.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=8348937]
 shape = SubResource("CapsuleShape2D_kogoh")

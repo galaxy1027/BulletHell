@@ -16,7 +16,6 @@ public partial class Player : CharacterBody2D
 
     public override void _Ready()
     {
-        GD.Print("Player Ready");
         ui_ref = GetNode<Ui>("%UI");
         ui_ref.UpdateLifeCounter(lives);
         current_speed = speed;
@@ -59,7 +58,6 @@ public partial class Player : CharacterBody2D
 
     public void Fire()
     {
-        GD.Print("Player Firing");
         PlayerBullet leftBullet = bulletScene.Instantiate<PlayerBullet>();
         PlayerBullet rightBullet = bulletScene.Instantiate<PlayerBullet>();
         leftBullet.GlobalPosition = this.GlobalPosition + new Vector2(-2, 0);
@@ -72,7 +70,6 @@ public partial class Player : CharacterBody2D
     public void Kill()
     {
         lives -= 1;
-        GD.Print("Player Died");
         ui_ref.UpdateLifeCounter(lives);
     }
 }
